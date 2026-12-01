@@ -4,7 +4,7 @@ I build things that extract structured data from systems that were never designe
 to hand it over: public APIs, scraped HTML tables, and raw game memory. Most of my
 work is in **Python**, **C#**, and **Lua**.
 
-I'm currently focused on data analysis and working toward data science roles.
+I'm focused on data analysis and working toward data analyst and data science roles.
 
 ---
 
@@ -38,14 +38,15 @@ price against revenue over time.
 ### 🔧 Tooling & Reverse Engineering
 
 Open-source tools for the [Archipelago](https://archipelago.gg) multi-game
-randomizer community — **27 tagged releases** across three actively maintained
-projects.
+randomizer community — **47 tagged releases** across six projects.
 
 | Project | What it does | Stack |
 |---|---|---|
 | **[Pokémon Snap Tracker](https://github.com/lighting8282/Pokemon-Snap-AP-Pop-Tracker)** | Reads live emulator memory to auto-track run progress in real time | `Lua` `Python` |
 | **[Kirby Air Ride Tracker](https://github.com/lighting8282/KAR-Poptracker)** | Maps GameCube memory layout to a logic-aware progress tracker | `Lua` |
+| **[Animal Crossing: New Horizons Tracker](https://github.com/lighting8282/Animal-Crossing-New-Horizons-Auto-tracking-Pop-tracker)** | Auto-tracking pack with its logic generated from the game's Archipelago world | `Lua` `Python` |
 | **[Unfair Flips Tracker](https://github.com/lighting8282/Unfair-Flips-PopTracker)** | Auto-tracking pack with item and location logic | `Lua` |
+| **[AP_10](https://github.com/lighting8282/AP-Phase10)** | Phase 10 as an Archipelago game: rules engine, world, and a desktop client | `Python` |
 | **[Fable AP Mod Work](https://github.com/lighting8282/Fable_AP_Mod_Work)** | Reverse-engineered game data definitions to support another developer's project | `C++` `Python` |
 
 The common thread with the analysis work: find the signal in an undocumented
@@ -54,9 +55,21 @@ didn't write it can rely on it.
 
 ---
 
+### 🎮 Games
+
+Games I design and build, tested with real players.
+
+| Game | What it is | Play |
+|---|---|---|
+| **AP Calc** | A calculator duel game in Unity: build an expression that hits the target before your opponent does. Playtest feedback, and what changed because of it, is logged in **[AP-Calc-Playtesting-Feedback](https://github.com/lighting8282/AP-Calc-Playtesting-Feedback)**. | Invite-only playtest |
+| **[AP Bo](https://github.com/lighting8282/AP-Bo)** | A stockpile card game for Archipelago, against computer opponents | [In the browser](https://lighting8282.github.io/AP-Bo/) |
+| **[Chiya Pasal](https://github.com/lighting8282/chiya-pasal-adult)** | Run a tea stall while learning romanized Nepali | [In the browser](https://lighting8282.github.io/chiya-pasal-adult/) |
+
+---
+
 ### 🛠 Working with
 
-`Python` · `pandas` · `NumPy` · `statsmodels` · `Jupyter` · `Quarto` · `Plotly` · `BeautifulSoup` · `SQL` · `C#` · `Lua` · `Git`
+`Python` · `pandas` · `NumPy` · `statsmodels` · `Jupyter` · `Quarto` · `Plotly` · `BeautifulSoup` · `SQL` · `C#` · `Unity` · `Lua` · `Git`
 
 📫 jon.trnka@gmail.com
 
