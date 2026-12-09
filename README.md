@@ -17,8 +17,9 @@ create those groups? 1,000 players sampled from the Bungie API and followed for
 two years, with cohort retention, a churn definition, a social funnel, survival
 models, and propensity matching to separate the group's effect from the kind of
 player who forms one. Validation checks re-run on every render, and the
-conclusions went through an adversarial review. The answer is "unproven", with
-a recommendation for a cheap randomised test. [Read the report](https://lighting8282.github.io/D2-Retention-Analysis/)
+conclusions went through an adversarial review. The answer: don't fund such
+features yet, since the data show no clear benefit, and run a cheap randomised
+test to settle the rest. [Read the report](https://lighting8282.github.io/D2-Retention-Analysis/)
 
 **[Battle of the Agents: Single vs. Multi](https://github.com/lighting8282/Battle-of-the-Agents-Single-vs-Multi)** · `Python` `OpenAI` `statsmodels` `Plotly` `Quarto`
 The follow-up to the benchmark below. Having established that an agent beats a
