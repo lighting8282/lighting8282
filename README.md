@@ -10,6 +10,16 @@ I'm focused on data analysis and working toward data analyst and data science ro
 
 ### 📊 Data & Analysis
 
+**[Destiny 2 Player Retention](https://github.com/lighting8282/D2-Retention-Analysis)** · `Python` `pandas` `lifelines` `Quarto`
+A product-analytics case study: do players who keep playing with the same group
+in their first two weeks stay longer, and should the game build features to
+create those groups? 1,000 players sampled from the Bungie API and followed for
+two years, with cohort retention, a churn definition, a social funnel, survival
+models, and propensity matching to separate the group's effect from the kind of
+player who forms one. Validation checks re-run on every render, and the
+conclusions went through an adversarial review. The answer is "unproven", with
+a recommendation for a cheap randomised test. [Read the report](https://lighting8282.github.io/D2-Retention-Analysis/)
+
 **[Battle of the Agents: Single vs. Multi](https://github.com/lighting8282/Battle-of-the-Agents-Single-vs-Multi)** · `Python` `OpenAI` `statsmodels` `Plotly` `Quarto`
 The follow-up to the benchmark below. Having established that an agent beats a
 plain LLM, this asks which kind of agent wins: one agent holding all three tools
